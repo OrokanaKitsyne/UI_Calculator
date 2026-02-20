@@ -1,0 +1,17 @@
+<Page x:Class="CalculatorUI.Pages.AboutPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="About">
+    <Grid>
+        <Border Padding="16" CornerRadius="12" BorderThickness="1" BorderBrush="#DDD">
+            <StackPanel>
+                <TextBlock Text="О программе" FontSize="18" FontWeight="SemiBold" Margin="0,0,0,12"/>
+                <TextBlock TextWrapping="Wrap">
+                    Десктоп-калькулятор для лабораторной работы «Классификация по доступу к коду и архитектуре приложения».
+                    Интерфейс содержит навигацию, хлебные крошки, подсказки и сообщения об ошибках ввода.
+                </TextBlock>
+                <TextBlock Margin="0,12,0,0" Text="Технологии: WPF, .NET, MSTest."/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
